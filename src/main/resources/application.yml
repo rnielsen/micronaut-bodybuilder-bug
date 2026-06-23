@@ -1,0 +1,20 @@
+micronaut:
+  application:
+    name: micronaut-bodybuilder-bug
+  security:
+    authentication: cookie
+    token:
+      jwt:
+        signatures:
+          secret:
+            generator:
+              secret: "please-change-this-to-a-much-longer-secret-value-1234567890"
+    oauth2:
+      clients:
+        microsoft:
+          client-id: test-client-id
+          client-secret: test-client-secret
+          authorization:
+            url: "https://login.microsoftonline.com/common/oauth2/v2.0/authorize"
+          token:
+            url: "https://login.microsoftonline.com/common/oauth2/v2.0/token"
